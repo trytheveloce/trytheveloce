@@ -1,0 +1,70 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:0a0a0a,100:3b82f6&height=260&section=header&text=Veloce&fontSize=92&fontColor=ffffff&fontAlignY=38&desc=Tokenized%20GPU%20compute%20marketplace%20%C2%B7%20Built%20for%20the%20AI%20economy&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="banner"/>
+
+<a href="https://useveloce.xyz">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=3b82f6&center=true&vCenter=true&width=860&lines=physical+GPU+infrastructure%2C+represented+onchain;every+node+benchmarked%2C+every+reward+verifiable;own+the+infrastructure+powering+AI;compute+runs.+rewards+flow." alt="typing"/>
+</a>
+
+<br/><br/>
+
+<a href="https://useveloce.xyz"><img src="https://img.shields.io/badge/website-useveloce.xyz-3b82f6?style=flat-square&labelColor=0a0a0a" alt="website"/></a>
+<a href="https://x.com/useveloce"><img src="https://img.shields.io/badge/twitter-%40useveloce-3b82f6?style=flat-square&labelColor=0a0a0a" alt="twitter"/></a>
+<a href="https://github.com/trytheveloce?tab=followers"><img src="https://img.shields.io/github/followers/trytheveloce?style=flat-square&color=3b82f6&labelColor=0a0a0a&label=followers" alt="followers"/></a>
+
+</div>
+
+<br/>
+
+## ⌬ &nbsp; what we build
+
+Veloce is a marketplace for **tokenized GPU compute**. Physical infrastructure — GPU nodes, miners, DePIN hardware — is onboarded, benchmarked, and represented onchain. Holders earn yield from real compute workloads. Every reward is verifiable, settled block by block, with no intermediaries.
+
+The AI economy runs on compute. Veloce makes that compute ownable.
+
+<br/>
+
+## ⌬ &nbsp; repositories
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [velocy](https://github.com/trytheveloce/velocy)
+
+Official command-line interface for the Veloce network.
+
+<a href="https://github.com/trytheveloce/velocy">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=trytheveloce&repo=velocy&theme=transparent&hide_border=true&title_color=3b82f6&icon_color=3b82f6&text_color=e8e8e8&bg_color=0a0a0a"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+#### Coming soon
+
+SDKs, contracts, and node operator tooling.
+
+<br/>
+
+```
+veloce-sdk        in development
+veloce-contracts  audit-pending
+veloce-node       private beta
+```
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## ⌬ &nbsp; links
+
+- 🌐 [useveloce.xyz](https://useveloce.xyz) — main site
+- 🐦 [@useveloce](https://x.com/useveloce) — updates
+- 📖 [Docs](https://useveloce.xyz) — coming soon
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:0a0a0a,100:0a0a0a&height=120&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+</div>
